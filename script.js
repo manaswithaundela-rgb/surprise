@@ -41,7 +41,7 @@ function checkPassword() {
 function showPhoto() {
     const photo = document.getElementById("photo");
 
-    photo.src = `photos/photo${currentPhoto}.jpg`;
+    photo.src = `photo${currentPhoto}.jpg`;
     document.getElementById("message").innerText =
         messages[currentPhoto - 1];
 }
